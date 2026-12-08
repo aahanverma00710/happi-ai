@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+/* Keep in sync with src/theme/tokens.ts */
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-ink: #2c2e3c;
+  --color-body: #6b6c78;
+  --color-muted: #4a4b58;
+  --color-page: #f7f8f9;
+  --color-card: #ffffff;
+  --color-line: #ecedf0;
+  --color-input-line: #dcdde2;
+  --color-subtle: #f4f5f7;
+  --color-coral: #fd6f63;
+  --color-coral-ink: #b23b30;
+  --color-blush: #fdedea;
+  --color-track: #eeeff2;
+  --color-user-bubble: #eaf0ff;
+  --color-lavender: #f1ebf8;
+  --color-lavender-ink: #4a2a73;
+
+  --radius-card: 20px;
+  --radius-input: 14px;
+
+  --shadow-login: 0 24px 60px rgba(44, 46, 60, 0.1);
+}
+
+@utility bg-glow {
+  background:
+    radial-gradient(700px 520px at 0% 0%, #ffd6cc, transparent 70%),
+    radial-gradient(620px 520px at 100% 100%, #ffe2bf, transparent 70%),
+    #ffffff;
+}
+
+@utility bg-logo {
+  background: radial-gradient(circle at 35% 30%, #ffc36b, #fd6f63 70%);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+}
